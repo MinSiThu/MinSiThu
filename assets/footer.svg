@@ -1,44 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="200" viewBox="0 0 1200 200">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="220" viewBox="0 0 1200 220">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e9f8ee" stop-opacity="0"/>
-      <stop offset="1" stop-color="#cfeecf"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F3EA"/>
+      <stop offset="0.65" stop-color="#F8E6C8"/>
+      <stop offset="1" stop-color="#F3CF9F"/>
     </linearGradient>
-    <symbol id="t" viewBox="-30 -80 60 80" overflow="visible">
-      <rect x="-4" y="-28" width="8" height="28" rx="2" fill="#7a5233"/>
-      <circle cx="-12" cy="-40" r="16" fill="#3f9a4c"/>
-      <circle cx="12" cy="-42" r="16" fill="#3f9a4c"/>
-      <circle cx="0" cy="-58" r="20" fill="#4cae57"/>
-      <circle cx="-5" cy="-62" r="9" fill="#8ee08f"/>
-    </symbol>
-    <symbol id="p" viewBox="-22 -80 44 80" overflow="visible">
-      <rect x="-3" y="-12" width="6" height="12" fill="#6b4529"/>
-      <path d="M0,-80 L-14,-50 L14,-50 Z M0,-64 L-18,-32 L18,-32 Z M0,-48 L-22,-10 L22,-10 Z" fill="#2f8046"/>
-    </symbol>
-    <clipPath id="c"><rect width="1200" height="200" rx="22"/></clipPath>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2B66E" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#F2B66E" stop-opacity="0"/>
+    </radialGradient>
+    <path id="c" d="M0,-100 L6,-84 L3,-84 L11,-64 L6,-64 L15,-42 L9,-42 L19,-16 L2,-16 L2,0 L-2,0 L-2,-16 L-19,-16 L-9,-42 L-15,-42 L-6,-64 L-11,-64 L-3,-84 L-6,-84 Z"/>
+    <path id="b" d="M-1.8,0 L-1.8,-26 C-20,-27 -30,-40 -25,-52 C-31,-66 -18,-80 -5,-76 C2,-90 22,-86 23,-71 C35,-64 31,-44 19,-40 C14,-30 6,-27 1.8,-26 L1.8,0 Z"/>
   </defs>
   <style>
-    .sw { transform-box: fill-box; transform-origin: 50% 100%; animation: sw 5s ease-in-out infinite; }
-    .b { animation-delay: -1.7s; animation-duration: 6s; } .c { animation-delay: -3.2s; animation-duration: 4.4s; }
-    @keyframes sw { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
-    .f { font-family: 'Nunito','Quicksand','Poppins','Segoe UI',Helvetica,Arial,sans-serif; }
+    .sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 7s ease-in-out infinite; }
+    .d1 { animation-delay: -2.3s; animation-duration: 8s; }
+    @keyframes sway { 0%,100% { transform: rotate(-0.8deg); } 50% { transform: rotate(0.8deg); } }
+    .sun { animation: set 10s ease-in-out infinite; }
+    @keyframes set { 0%,100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+    .sans { font-family: 'Inter','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif; }
+    .serif { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif; }
   </style>
-  <g clip-path="url(#c)">
-    <rect width="1200" height="200" fill="url(#bg)"/>
-    <path d="M0,160 C200,140 400,150 600,142 C800,134 1000,152 1200,144 L1200,200 L0,200 Z" fill="#7cc576"/>
-    <path d="M0,180 C240,166 460,176 700,168 C900,162 1060,174 1200,170 L1200,200 L0,200 Z" fill="#4fa457"/>
-    <g class="sw"><use href="#t" xlink:href="#t" x="-30" y="-80" width="60" height="80" transform="translate(60,160)"/></g>
-    <g class="sw b"><use href="#p" xlink:href="#p" x="-22" y="-80" width="44" height="80" transform="translate(120,156)"/></g>
-    <g class="sw c"><use href="#t" xlink:href="#t" x="-22" y="-60" width="44" height="60" transform="translate(170,156)"/></g>
-    <g class="sw b"><use href="#p" xlink:href="#p" x="-16" y="-58" width="32" height="58" transform="translate(240,154)"/></g>
-    <g class="sw"><use href="#t" xlink:href="#t" x="-26" y="-70" width="52" height="70" transform="translate(300,154)"/></g>
-    <g class="sw c"><use href="#t" xlink:href="#t" x="-26" y="-70" width="52" height="70" transform="translate(900,150)"/></g>
-    <g class="sw b"><use href="#p" xlink:href="#p" x="-16" y="-58" width="32" height="58" transform="translate(960,152)"/></g>
-    <g class="sw"><use href="#t" xlink:href="#t" x="-22" y="-60" width="44" height="60" transform="translate(1030,150)"/></g>
-    <g class="sw c"><use href="#p" xlink:href="#p" x="-22" y="-80" width="44" height="80" transform="translate(1085,150)"/></g>
-    <g class="sw b"><use href="#t" xlink:href="#t" x="-30" y="-80" width="60" height="80" transform="translate(1150,152)"/></g>
-  </g>
-  <text x="600" y="92" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#1f5c33">Plant good things. Grow them patiently. 🌱</text>
-  <rect x="568" y="102" width="64" height="4" rx="2" fill="#E08A2E"/>
-  <text x="600" y="130" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#C8721F">Thanks for stopping by the grove ☕</text>
+  <rect width="1200" height="220" fill="url(#sky)"/>
+  <g class="sun"><circle cx="600" cy="190" r="170" fill="url(#glow)"/><circle cx="600" cy="190" r="52" fill="#EFA65A" opacity=".85"/></g>
+  <path d="M0,220 L0,194.8 L12,195.5 L24,196.0 L36,196.3 L48,196.5 L60,196.5 L72,196.5 L84,196.3 L96,196.0 L108,195.6 L120,195.1 L132,194.6 L144,194.1 L156,193.5 L168,193.0 L180,192.5 L192,192.0 L204,191.6 L216,191.3 L228,191.1 L240,191.0 L252,190.9 L264,191.0 L276,191.1 L288,191.3 L300,191.6 L312,192.0 L324,192.4 L336,192.8 L348,193.2 L360,193.6 L372,194.0 L384,194.4 L396,194.6 L408,194.8 L420,194.9 L432,194.8 L444,194.6 L456,194.3 L468,193.9 L480,193.2 L492,192.5 L504,191.6 L516,190.6 L528,189.5 L540,188.3 L552,187.0 L564,185.6 L576,184.2 L588,182.8 L600,181.4 L612,180.0 L624,178.7 L636,177.5 L648,176.4 L660,175.4 L672,174.5 L684,173.8 L696,173.2 L708,172.8 L720,172.5 L732,172.5 L744,172.5 L756,172.8 L768,173.2 L780,173.7 L792,174.3 L804,175.0 L816,175.7 L828,176.5 L840,177.4 L852,178.2 L864,179.0 L876,179.8 L888,180.5 L900,181.2 L912,181.8 L924,182.3 L936,182.7 L948,183.0 L960,183.2 L972,183.3 L984,183.3 L996,183.2 L1008,183.1 L1020,182.9 L1032,182.7 L1044,182.4 L1056,182.2 L1068,182.0 L1080,181.8 L1092,181.7 L1104,181.7 L1116,181.7 L1128,181.9 L1140,182.2 L1152,182.6 L1164,183.1 L1176,183.8 L1188,184.5 L1200,185.4 L1200,220 Z" fill="#9FBF93"/>
+  <g transform="translate(24.5,199.0) scale(0.38)"><use class="sway" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(34.0,199.3) scale(0.35)"><use class="sway" href="#b" xlink:href="#b" fill="#90B385"/></g>
+  <g transform="translate(119.9,198.1) scale(0.42)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(142.6,197.1) scale(0.41)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(142.7,197.1) scale(0.33)"><use class="sway d1" href="#b" xlink:href="#b" fill="#90B385"/></g>
+  <g transform="translate(171.2,195.8) scale(0.33)"><use class="sway" href="#b" xlink:href="#b" fill="#90B385"/></g>
+  <g transform="translate(173.7,195.7) scale(0.34)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(183.9,195.3) scale(0.36)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(244.2,193.9) scale(0.45)"><use class="sway" href="#b" xlink:href="#b" fill="#90B385"/></g>
+  <g transform="translate(258.2,193.9) scale(0.35)"><use class="sway" href="#b" xlink:href="#b" fill="#90B385"/></g>
+  <g transform="translate(266.0,194.0) scale(0.44)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(283.5,194.2) scale(0.33)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(904.0,184.4) scale(0.31)"><use class="sway d1" href="#b" xlink:href="#b" fill="#90B385"/></g>
+  <g transform="translate(1119.0,184.8) scale(0.35)"><use class="sway" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(1137.0,185.1) scale(0.33)"><use class="sway d1" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <g transform="translate(1185.7,187.4) scale(0.42)"><use class="sway" href="#c" xlink:href="#c" fill="#90B385"/></g>
+  <path d="M0,220 L0,207.4 L12,206.7 L24,205.9 L36,205.2 L48,204.4 L60,203.7 L72,203.1 L84,202.5 L96,201.9 L108,201.4 L120,201.0 L132,200.7 L144,200.4 L156,200.2 L168,200.0 L180,199.9 L192,199.9 L204,199.9 L216,200.0 L228,200.1 L240,200.3 L252,200.5 L264,200.7 L276,200.9 L288,201.1 L300,201.3 L312,201.5 L324,201.6 L336,201.7 L348,201.7 L360,201.7 L372,201.7 L384,201.6 L396,201.4 L408,201.1 L420,200.8 L432,200.5 L444,200.0 L456,199.5 L468,199.0 L480,198.4 L492,197.8 L504,197.2 L516,196.5 L528,195.9 L540,195.2 L552,194.6 L564,194.0 L576,193.4 L588,192.9 L600,192.5 L612,192.1 L624,191.8 L636,191.5 L648,191.4 L660,191.3 L672,191.3 L684,191.4 L696,191.7 L708,192.0 L720,192.4 L732,192.8 L744,193.4 L756,194.0 L768,194.7 L780,195.4 L792,196.2 L804,197.0 L816,197.8 L828,198.6 L840,199.5 L852,200.3 L864,201.1 L876,201.8 L888,202.5 L900,203.2 L912,203.8 L924,204.4 L936,204.8 L948,205.2 L960,205.5 L972,205.8 L984,206.0 L996,206.1 L1008,206.1 L1020,206.1 L1032,206.0 L1044,205.9 L1056,205.7 L1068,205.5 L1080,205.3 L1092,205.0 L1104,204.8 L1116,204.5 L1128,204.3 L1140,204.1 L1152,204.0 L1164,203.9 L1176,203.8 L1188,203.8 L1200,203.8 L1200,220 Z" fill="#2F5E40"/>
+  <g transform="translate(39.0,208.0) scale(0.73)"><use class="sway" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(78.4,205.7) scale(0.78)"><use class="sway" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(124.2,203.9) scale(0.90)"><use class="sway" href="#b" xlink:href="#b" fill="#2A563A"/></g>
+  <g transform="translate(189.2,202.9) scale(0.90)"><use class="sway" href="#b" xlink:href="#b" fill="#2A563A"/></g>
+  <g transform="translate(201.6,202.9) scale(0.77)"><use class="sway d1" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(247.3,203.4) scale(0.63)"><use class="sway d1" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(950.8,208.3) scale(0.88)"><use class="sway d1" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(988.4,209.0) scale(0.60)"><use class="sway d1" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(1018.4,209.1) scale(0.93)"><use class="sway d1" href="#b" xlink:href="#b" fill="#2A563A"/></g>
+  <g transform="translate(1025.2,209.0) scale(0.62)"><use class="sway" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(1040.3,208.9) scale(0.63)"><use class="sway" href="#b" xlink:href="#b" fill="#2A563A"/></g>
+  <g transform="translate(1143.7,207.1) scale(0.67)"><use class="sway d1" href="#c" xlink:href="#c" fill="#2A563A"/></g>
+  <g transform="translate(1168.1,206.8) scale(0.67)"><use class="sway" href="#b" xlink:href="#b" fill="#2A563A"/></g>
+  <g transform="translate(1178.4,206.8) scale(0.66)"><use class="sway" href="#b" xlink:href="#b" fill="#2A563A"/></g>
+  <text x="600" y="66" text-anchor="middle" class="serif" font-size="30" font-weight="600" fill="#1E3B2A">Plant good things. Grow them patiently.</text>
+  <rect x="578" y="82" width="44" height="2.5" fill="#C8772F"/>
+  <text x="600" y="110" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#A85F1E" letter-spacing="3.5">THANKS FOR STOPPING BY</text>
 </svg>

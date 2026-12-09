@@ -34,14 +34,18 @@ My path started in **medicine**, grew through **computer science**, and now has 
 
 ## ☕ Now Growing · V8 Coffee
 
-<img src="./assets/v8coffee.svg" width="100%" alt="V8 Coffee: specialty coffee from Ywangan" />
+<a href="https://v8coffee.co"><img src="./assets/v8coffee.svg" width="100%" alt="V8 Coffee: specialty coffee from Ywangan" /></a>
 
-Right now most of my energy goes into **V8 Coffee**. The goal is to make it a **nationwide trusted coffee brand, rooted in Ywangan**.
+Right now most of my energy goes into **[V8 Coffee](https://v8coffee.co)**. The goal is to make it a **nationwide trusted coffee brand, rooted in Ywangan**.
 
 - 🌿 **From the source:** highland coffee from Ywangan's farms and growers
 - 🤝 **Built on trust:** consistent quality, honest sourcing, and every cup worth coming back to
 - 🗺️ **Going nationwide:** taking Ywangan coffee from the hills to cups all over the country
 - 🤖 **Tech in the roots:** using my data and AI background to grow the business the smart way
+
+<p align="center">
+  <a href="https://v8coffee.co"><img src="https://img.shields.io/badge/Visit-v8coffee.co-2F6B45?style=for-the-badge&labelColor=C8772F" alt="Visit v8coffee.co" /></a>
+</p>
 
 <img src="./assets/divider.svg" width="100%" />
 
@@ -91,11 +95,21 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+
+<sub><i>🌱 Data & Big Data</i></sub><br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
 
 <sub><i>🌱 Languages</i></sub><br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 
 <sub><i>🌱 Web & Mobile</i></sub><br/>
@@ -112,10 +126,18 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 
-<sub><i>🌱 Cloud & Hardware</i></sub><br/>
+<sub><i>🌱 Cloud & DevOps</i></sub><br/>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+
+<sub><i>🌱 Hardware</i></sub><br/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
 <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 
