@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="84" viewBox="0 0 1200 84">
+  <defs>
+    <pattern id="sleepers" width="16" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="9" height="4" rx="1" fill="#CDBB9C"/>
+    </pattern>
+    <path id="c" d="M0,-100 L6,-84 L3,-84 L11,-64 L6,-64 L15,-42 L9,-42 L19,-16 L2,-16 L2,0 L-2,0 L-2,-16 L-19,-16 L-9,-42 L-15,-42 L-6,-64 L-11,-64 L-3,-84 L-6,-84 Z"/>
+    <g id="w6"><circle r="6" fill="#26322A"/><g class="spin"><path d="M-4.5,0 H4.5 M0,-4.5 V4.5" stroke="#7C8A7F" stroke-width="1.2"/></g><circle r="1.6" fill="#E08A2E"/></g>
+    <g id="w8"><circle r="8" fill="#26322A"/><g class="spin"><path d="M-6.5,0 H6.5 M0,-6.5 V6.5 M-4.6,-4.6 L4.6,4.6 M-4.6,4.6 L4.6,-4.6" stroke="#7C8A7F" stroke-width="1.2"/></g><circle r="2" fill="#E08A2E"/></g>
+  </defs>
+  <style>
+    .train { animation: run 18s linear infinite; }
+    @keyframes run { from { transform: translateX(-340px); } to { transform: translateX(1220px); } }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin .8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .puff { transform-box: fill-box; transform-origin: center; animation: puff 1.8s ease-out infinite; opacity: 0; }
+    .p2 { animation-delay: -.6s; } .p3 { animation-delay: -1.2s; }
+    @keyframes puff { 0% { transform: translate(0,0) scale(.4); opacity: .7; } 100% { transform: translate(-26px,-14px) scale(1.6); opacity: 0; } }
+    .bob { animation: bob .5s ease-in-out infinite alternate; }
+    @keyframes bob { to { transform: translateY(-0.6px); } }
+  </style>
+
+  <!-- background trees -->
+  <g fill="#D6E5CF">
+    <use href="#c" xlink:href="#c" transform="translate(90,62) scale(.32)"/>
+    <use href="#c" xlink:href="#c" transform="translate(112,62) scale(.24)"/>
+    <use href="#c" xlink:href="#c" transform="translate(380,62) scale(.28)"/>
+    <use href="#c" xlink:href="#c" transform="translate(640,62) scale(.34)"/>
+    <use href="#c" xlink:href="#c" transform="translate(662,62) scale(.26)"/>
+    <use href="#c" xlink:href="#c" transform="translate(920,62) scale(.3)"/>
+    <use href="#c" xlink:href="#c" transform="translate(1110,62) scale(.33)"/>
+    <use href="#c" xlink:href="#c" transform="translate(1132,62) scale(.22)"/>
+  </g>
+
+  <!-- track -->
+  <rect x="0" y="63" width="1200" height="5" fill="url(#sleepers)"/>
+  <line x1="0" y1="62" x2="1200" y2="62" stroke="#8A7560" stroke-width="2"/>
+
+  <g class="train">
+    <g class="bob">
+      <!-- couplers -->
+      <path d="M62,50 H70 M132,50 H140 M202,50 H212" stroke="#1E3B2A" stroke-width="2"/>
+
+      <!-- car 1: coffee sacks -->
+      <rect x="0" y="36" width="62" height="18" rx="2" fill="#D98A3A"/>
+      <rect x="0" y="36" width="62" height="3" fill="#B8692A"/>
+      <rect x="5" y="26" width="16" height="11" rx="4" fill="#EAD9B8"/>
+      <rect x="23" y="26" width="16" height="11" rx="4" fill="#E2CDA6"/>
+      <rect x="41" y="26" width="16" height="11" rx="4" fill="#EAD9B8"/>
+      <rect x="14" y="17" width="16" height="10" rx="4" fill="#E2CDA6"/>
+      <rect x="32" y="17" width="16" height="10" rx="4" fill="#EAD9B8"/>
+
+      <!-- car 2: crates -->
+      <rect x="70" y="40" width="62" height="14" rx="2" fill="#4F8A5A"/>
+      <rect x="74" y="22" width="26" height="18" fill="#C9A577"/>
+      <path d="M74,22 L100,40 M100,22 L74,40" stroke="#A9864F" stroke-width="1.2"/>
+      <rect x="102" y="26" width="26" height="14" fill="#D4B489"/>
+      <path d="M102,26 L128,40 M128,26 L102,40" stroke="#A9864F" stroke-width="1.2"/>
+
+      <!-- car 3: hopper of coffee beans -->
+      <path d="M140,34 H202 L198,54 H144 Z" fill="#2F6B45"/>
+      <path d="M142,34 C150,22 192,22 200,34 Z" fill="#5A3A22"/>
+      <g fill="#7A5233">
+        <ellipse cx="156" cy="30" rx="3.2" ry="2.2"/><ellipse cx="166" cy="27" rx="3.2" ry="2.2"/>
+        <ellipse cx="177" cy="26" rx="3.2" ry="2.2"/><ellipse cx="187" cy="29" rx="3.2" ry="2.2"/>
+      </g>
+
+      <!-- locomotive -->
+      <rect x="210" y="46" width="94" height="9" rx="1" fill="#1E3B2A"/>
+      <rect x="230" y="30" width="66" height="18" rx="8" fill="#2F6B45"/>
+      <rect x="252" y="30" width="4" height="18" fill="#E08A2E"/>
+      <circle cx="295" cy="39" r="9" fill="#24563A"/>
+      <circle cx="298" cy="30" r="2.8" fill="#F2C48A"/>
+      <rect x="276" y="16" width="9" height="15" fill="#1E3B2A"/>
+      <rect x="273" y="13" width="15" height="4" rx="1" fill="#1E3B2A"/>
+      <rect x="208" y="18" width="30" height="30" rx="2" fill="#2F6B45"/>
+      <rect x="204" y="14" width="38" height="5" rx="2" fill="#1E3B2A"/>
+      <rect x="215" y="24" width="16" height="10" rx="2" fill="#F6E7C8"/>
+      <path d="M304,46 L316,62 L304,62 Z" fill="#1E3B2A"/>
+
+      <!-- smoke -->
+      <g fill="#C9CFC6">
+        <circle class="puff" cx="280" cy="8" r="5"/>
+        <circle class="puff p2" cx="280" cy="8" r="5"/>
+        <circle class="puff p3" cx="280" cy="8" r="5"/>
+      </g>
+    </g>
+
+    <!-- wheels -->
+    <use href="#w6" xlink:href="#w6" x="14" y="56"/><use href="#w6" xlink:href="#w6" x="48" y="56"/>
+    <use href="#w6" xlink:href="#w6" x="84" y="56"/><use href="#w6" xlink:href="#w6" x="118" y="56"/>
+    <use href="#w6" xlink:href="#w6" x="154" y="56"/><use href="#w6" xlink:href="#w6" x="188" y="56"/>
+    <use href="#w8" xlink:href="#w8" x="222" y="54"/><use href="#w8" xlink:href="#w8" x="246" y="54"/>
+    <use href="#w8" xlink:href="#w8" x="270" y="54"/><use href="#w6" xlink:href="#w6" x="296" y="56"/>
+  </g>
+</svg>

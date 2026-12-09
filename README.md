@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Min Si Thu: green highland hills with trees and coffee plants" />
+<img src="./assets/header.svg" width="100%" alt="Min Si Thu: layered green highlands with trees" />
 
 <br/>
 
-<i>🌳 From medicine to machines to coffee hills, I like growing things that last.</i>
+<i>From medicine to machines to coffee hills, I like building things that last.</i>
 
 <br/><br/>
 
@@ -20,11 +20,17 @@
 
 ## 🌱 Hello there!
 
-I'm a **founder, AI educator, and software engineer**.
-My path started in **medicine**, grew through **computer science**, and now has deep roots in the **coffee hills of Ywangan** 🌄.
-I love building things that are practical, friendly, and made to grow.
+I'm someone who **delivers goals and solutions to businesses**.
+I start from the problem a business really has, then design and build the system that solves it, from strategy all the way to working software.
 
-<img src="./assets/divider.svg" width="100%" />
+Right now I'm focused on two things:
+
+- 🚚 **Supply chain ecosystems:** connecting farms, processors, logistics, and customers so products move reliably from source to shelf
+- 🤖 **AI systems:** practical AI that plugs into real operations to forecast, automate, and help teams decide faster
+
+My path started in **medicine**, grew through **computer science**, and now has roots in the **coffee hills of Ywangan**.
+
+<img src="./assets/divider-train.svg" width="100%" alt="A small train carrying coffee across the track" />
 
 ## ☕ Now Growing · V8 Coffee
 
@@ -75,7 +81,7 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 - 💬 Got a question? [Open an issue](https://github.com/MinSiThu/MinSiThu/issues) and I'll get back to you
 - 🍃 Off the clock: travelling, walking among trees, and tasting coffee
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider-train.svg" width="100%" alt="A small train carrying coffee across the track" />
 
 ## 🧰 Tech & AI Skills
 
@@ -136,7 +142,7 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider-train.svg" width="100%" alt="A small train carrying coffee across the track" />
 
 <div align="center">
 
