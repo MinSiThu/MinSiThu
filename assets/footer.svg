@@ -39,5 +39,6 @@
     <g class="sw b"><use href="#t" xlink:href="#t" x="-30" y="-80" width="60" height="80" transform="translate(1150,152)"/></g>
   </g>
   <text x="600" y="92" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#1f5c33">Plant good things. Grow them patiently. 🌱</text>
-  <text x="600" y="122" text-anchor="middle" class="f" font-size="15" font-weight="600" fill="#4a8f52">Thanks for stopping by the grove ☕</text>
+  <rect x="568" y="102" width="64" height="4" rx="2" fill="#E08A2E"/>
+  <text x="600" y="130" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#C8721F">Thanks for stopping by the grove ☕</text>
 </svg>

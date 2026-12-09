@@ -176,8 +176,10 @@
 
   <!-- text card -->
   <rect x="48" y="66" width="470" height="196" rx="22" fill="#ffffff" opacity=".82"/>
-  <text x="78" y="112" class="title" font-size="17" font-weight="700" fill="#4a8f52" letter-spacing="3">HELLO, I'M</text>
+  <rect x="48" y="66" width="8" height="196" rx="4" fill="#E08A2E"/>
+  <text x="78" y="112" class="title" font-size="17" font-weight="800" fill="#E08A2E" letter-spacing="3">HELLO, I'M</text>
   <text x="76" y="170" class="title" font-size="58" font-weight="800" fill="#1f5c33">Min Si Thu</text>
-  <text x="78" y="206" class="title" font-size="20" font-weight="600" fill="#3d6b47">Founder · AI Educator · Engineer</text>
-  <text x="78" y="240" class="title" font-size="16" font-weight="600" fill="#7a5233">☕ Growing V8 Coffee from the hills of Ywangan</text>
+  <rect x="78" y="182" width="64" height="5" rx="2.5" fill="#E08A2E"/>
+  <text x="78" y="214" class="title" font-size="20" font-weight="600" fill="#3d6b47">Founder · AI Educator · Engineer</text>
+  <text x="78" y="244" class="title" font-size="16" font-weight="700" fill="#A85F1E">☕ Growing V8 Coffee from the hills of Ywangan</text>
 </svg>

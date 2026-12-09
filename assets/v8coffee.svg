@@ -74,11 +74,13 @@
     </g>
   </g>
 
-  <text x="60" y="70" class="f" font-size="16" font-weight="800" fill="#a8e6a1" letter-spacing="3">
+  <text x="60" y="70" class="f" font-size="16" font-weight="800" fill="#F2A54A" letter-spacing="3">
     <tspan class="dot">●</tspan> WHAT I'M BUILDING NOW
   </text>
   <text x="58" y="136" class="f" font-size="60" font-weight="900" fill="#ffffff">V8 Coffee</text>
-  <text x="60" y="178" class="f" font-size="21" font-weight="600" fill="#e3f7df">Specialty coffee grown in the highlands of Ywangan,</text>
-  <text x="60" y="206" class="f" font-size="21" font-weight="600" fill="#e3f7df">on its way to becoming a nationwide trusted brand.</text>
-  <text x="60" y="250" class="f" font-size="16" font-weight="700" fill="#ffd95a">🌱 Farm  →  ☕ Roast  →  🇲🇲 Every cup, nationwide</text>
+  <rect x="60" y="150" width="80" height="5" rx="2.5" fill="#F2A54A"/>
+  <text x="60" y="186" class="f" font-size="21" font-weight="600" fill="#e3f7df">Specialty coffee grown in the highlands of Ywangan,</text>
+  <text x="60" y="214" class="f" font-size="21" font-weight="600" fill="#e3f7df">on its way to becoming a nationwide trusted brand.</text>
+  <rect x="52" y="234" width="430" height="34" rx="17" fill="#E08A2E" opacity=".22"/>
+  <text x="70" y="257" class="f" font-size="16" font-weight="700" fill="#FFC979">🌱 Farm  →  ☕ Roast  →  🇲🇲 Every cup, nationwide</text>
 </svg>
