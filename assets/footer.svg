@@ -1,17 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="200" viewBox="0 0 1200 200">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffc48a" stop-opacity="0"/>
-      <stop offset=".45" stop-color="#f08a7a" stop-opacity=".7"/>
-      <stop offset="1" stop-color="#3a2a7a"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f8ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#cfeecf"/>
     </linearGradient>
+    <symbol id="t" viewBox="-30 -80 60 80" overflow="visible">
+      <rect x="-4" y="-28" width="8" height="28" rx="2" fill="#7a5233"/>
+      <circle cx="-12" cy="-40" r="16" fill="#3f9a4c"/>
+      <circle cx="12" cy="-42" r="16" fill="#3f9a4c"/>
+      <circle cx="0" cy="-58" r="20" fill="#4cae57"/>
+      <circle cx="-5" cy="-62" r="9" fill="#8ee08f"/>
+    </symbol>
+    <symbol id="p" viewBox="-22 -80 44 80" overflow="visible">
+      <rect x="-3" y="-12" width="6" height="12" fill="#6b4529"/>
+      <path d="M0,-80 L-14,-50 L14,-50 Z M0,-64 L-18,-32 L18,-32 Z M0,-48 L-22,-10 L22,-10 Z" fill="#2f8046"/>
+    </symbol>
+    <clipPath id="c"><rect width="1200" height="200" rx="22"/></clipPath>
   </defs>
   <style>
-    .serif { font-family: 'Cormorant Garamond',Georgia,'Times New Roman',serif; }
-    .f { animation: fade 5s ease-in-out infinite; }
-    @keyframes fade { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    .sw { transform-box: fill-box; transform-origin: 50% 100%; animation: sw 5s ease-in-out infinite; }
+    .b { animation-delay: -1.7s; animation-duration: 6s; } .c { animation-delay: -3.2s; animation-duration: 4.4s; }
+    @keyframes sw { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    .f { font-family: 'Nunito','Quicksand','Poppins','Segoe UI',Helvetica,Arial,sans-serif; }
   </style>
-  <rect width="1200" height="140" fill="url(#g)"/>
-  <path d="M0,140 L0,110 C150,96 260,112 400,104 C560,94 680,116 820,108 C960,100 1080,112 1200,104 L1200,140 Z" fill="#241a4e"/>
-  <text x="600" y="72" text-anchor="middle" class="serif f" font-size="22" font-style="italic" fill="#fffaf3">"Threads that connect, tangle, and find their way back."</text>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="200" fill="url(#bg)"/>
+    <path d="M0,160 C200,140 400,150 600,142 C800,134 1000,152 1200,144 L1200,200 L0,200 Z" fill="#7cc576"/>
+    <path d="M0,180 C240,166 460,176 700,168 C900,162 1060,174 1200,170 L1200,200 L0,200 Z" fill="#4fa457"/>
+    <g class="sw"><use href="#t" xlink:href="#t" x="-30" y="-80" width="60" height="80" transform="translate(60,160)"/></g>
+    <g class="sw b"><use href="#p" xlink:href="#p" x="-22" y="-80" width="44" height="80" transform="translate(120,156)"/></g>
+    <g class="sw c"><use href="#t" xlink:href="#t" x="-22" y="-60" width="44" height="60" transform="translate(170,156)"/></g>
+    <g class="sw b"><use href="#p" xlink:href="#p" x="-16" y="-58" width="32" height="58" transform="translate(240,154)"/></g>
+    <g class="sw"><use href="#t" xlink:href="#t" x="-26" y="-70" width="52" height="70" transform="translate(300,154)"/></g>
+    <g class="sw c"><use href="#t" xlink:href="#t" x="-26" y="-70" width="52" height="70" transform="translate(900,150)"/></g>
+    <g class="sw b"><use href="#p" xlink:href="#p" x="-16" y="-58" width="32" height="58" transform="translate(960,152)"/></g>
+    <g class="sw"><use href="#t" xlink:href="#t" x="-22" y="-60" width="44" height="60" transform="translate(1030,150)"/></g>
+    <g class="sw c"><use href="#p" xlink:href="#p" x="-22" y="-80" width="44" height="80" transform="translate(1085,150)"/></g>
+    <g class="sw b"><use href="#t" xlink:href="#t" x="-30" y="-80" width="60" height="80" transform="translate(1150,152)"/></g>
+  </g>
+  <text x="600" y="92" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#1f5c33">Plant good things. Grow them patiently. 🌱</text>
+  <text x="600" y="122" text-anchor="middle" class="f" font-size="15" font-weight="600" fill="#4a8f52">Thanks for stopping by the grove ☕</text>
 </svg>
