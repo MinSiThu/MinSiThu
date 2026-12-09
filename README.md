@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Min Si Thu: layered green highlands with trees" />
+<img src="./assets/header.svg?v=3" width="100%" alt="Min Si Thu: layered green highlands with trees" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## 🌱 Hello there!
 
@@ -30,11 +30,11 @@ Right now I'm focused on two things:
 
 My path started in **medicine**, grew through **computer science**, and now has roots in the **coffee hills of Ywangan**.
 
-<img src="./assets/divider-train.svg" width="100%" alt="A small train carrying coffee across the track" />
+<img src="./assets/divider-train.svg?v=3" width="100%" alt="A small train carrying coffee across the track" />
 
 ## ☕ Now Growing · V8 Coffee
 
-<a href="https://v8coffee.co"><img src="./assets/v8coffee.svg" width="100%" alt="V8 Coffee: specialty coffee from Ywangan" /></a>
+<a href="https://v8coffee.co"><img src="./assets/v8coffee.svg?v=3" width="100%" alt="V8 Coffee: specialty coffee from Ywangan" /></a>
 
 Right now most of my energy goes into **[V8 Coffee](https://v8coffee.co)**. The goal is to make it a **nationwide trusted coffee brand, rooted in Ywangan**.
 
@@ -47,7 +47,7 @@ Right now most of my energy goes into **[V8 Coffee](https://v8coffee.co)**. The 
   <a href="https://v8coffee.co"><img src="https://img.shields.io/badge/Visit-v8coffee.co-2F6B45?style=for-the-badge&labelColor=C8772F" alt="Visit v8coffee.co" /></a>
 </p>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## 🌳 Other Trees I've Planted
 
@@ -85,7 +85,7 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 - 💬 Got a question? [Open an issue](https://github.com/MinSiThu/MinSiThu/issues) and I'll get back to you
 - 🍃 Off the clock: travelling, walking among trees, and tasting coffee
 
-<img src="./assets/divider-train.svg" width="100%" alt="A small train carrying coffee across the track" />
+<img src="./assets/divider-train.svg?v=3" width="100%" alt="A small train carrying coffee across the track" />
 
 ## 🧰 Tech & AI Skills
 
@@ -102,8 +102,7 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
 
 <sub><i>🌱 Languages</i></sub><br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -143,7 +142,7 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/divider.svg?v=3" width="100%" />
 
 ## 🌿 GitHub Garden
 
@@ -164,7 +163,7 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 
 </div>
 
-<img src="./assets/divider-train.svg" width="100%" alt="A small train carrying coffee across the track" />
+<img src="./assets/divider-train.svg?v=3" width="100%" alt="A small train carrying coffee across the track" />
 
 <div align="center">
 
@@ -172,6 +171,6 @@ Burmese AI libraries like [burmese-voice](https://github.com/MinSiThu/burmese-vo
 
 ☕ <i>If my work helped you, come share a cup of V8 Coffee with me.</i>
 
-<img src="./assets/footer.svg" width="100%" alt="A row of green trees" />
+<img src="./assets/footer.svg?v=3" width="100%" alt="A row of green trees" />
 
 </div>
