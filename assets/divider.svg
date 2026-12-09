@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+  <style>
+    .t { fill: none; stroke: #e8344e; stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 1300;
+         animation: d 6s ease-in-out infinite; }
+    @keyframes d { 0% { stroke-dashoffset: 1300; } 50%,75% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -1300; } }
+    .s { fill: #ffd6a5; animation: tw 2.6s ease-in-out infinite; transform-origin: 600px 20px; }
+    @keyframes tw { 0%,100% { opacity: .4; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.15); } }
+  </style>
+  <path d="M0,20 C200,6 380,34 560,20" fill="none" stroke="#e8344e" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M640,20 C820,6 1000,34 1200,20" fill="none" stroke="#e8344e" stroke-opacity=".18" stroke-width="2"/>
+  <path class="t" d="M0,20 C200,6 380,34 560,20 M640,20 C820,6 1000,34 1200,20"/>
+  <path class="s" d="M600,8 L603,17 L612,20 L603,23 L600,32 L597,23 L588,20 L597,17 Z"/>
+</svg>
