@@ -1,74 +1,92 @@
-### Hi there, I am Min Si Thu 👋
-![](https://komarev.com/ghpvc/?username=MinSiThu)
+<div align="center">
 
-#### How to reach me on social!
+# Hi, I'm Min Si Thu 👋
 
-- [Twitter](https://twitter.com/minsith09364146)
-- [Linkedin](https://www.linkedin.com/in/min-si-thu-265917171)
-- [Facebook](https://www.facebook.com/profile.php?id=100008064318566)
-- [Medium](https://medium.com/@minsithu_53495)
-- [Youtube](https://www.youtube.com/@mstengine286)
+**Software Engineer · AI Researcher · Builder of Burmese NLP**
 
-#### About Me
+Bangkok, Thailand · Making AI work for low-resource languages
 
-- 😸 I am a software engineer and AI enthusiast.
-- 🦸 I built MyanmarGPT - Generative Pretrained Transformer in Burmese Language
-- :dolphin: Strongly interested in making open-source.
-- :seedling: I write articles on Medium. [Follow me](https://medium.com/@minsithu_53495).
-- :tea: You can buy me tea for open source contributions and articles I made.
-- :postbox: Ask me about anything [here](https://github.com/MinSiThu/MinSiThu/issues).
-- ⚡ Fun fact: I like to travel.
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/minsith09364146)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/min-si-thu-265917171)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100008064318566)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@minsithu_53495)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@mstengine286)
+![Profile views](https://komarev.com/ghpvc/?username=MinSiThu&style=for-the-badge&color=blue&label=Profile+views)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=MinSiThu&theme=discord)](https://github-profile-trophy.vercel.app/?username=MinSiThu)
+</div>
 
+---
 
-[![Min Si Thu's GitHub stats](https://github-readme-stats.vercel.app/api?username=MinSiThu&count_private=true&show_icons=true)](https://github-readme-stats.vercel.app/api?username=MinSiThu&count_private=true&show_icons=true)
+### 🧠 About Me
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MinSiThu&langs_count=8)](https://github-readme-stats.vercel.app/api/top-langs/?username=MinSiThu&langs_count=8)
+- 🦸 Built **[MyanmarGPT](https://github.com/MinSiThu/MyanmarGPT)**, the first open-source generative pretrained transformer for the Burmese language
+- 🌏 Co-author of **Sailor2**, a multilingual language model for Southeast Asian languages
+- 🎓 Founder of **VirgoLearn**, a Burmese-language AI education platform
+- 🐬 Strong believer in open source, and I build in public
+- 🌱 I write about AI and engineering on [Medium](https://medium.com/@minsithu_53495)
+- 📬 Questions? [Open an issue here](https://github.com/MinSiThu/MinSiThu/issues)
+- ⚡ Fun fact: I love to travel
 
-### Languages and Tools
+---
 
-![Tensorflow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white)
+### 🛠️ Languages & Tools
 
-![Javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+**AI / ML**
+<br/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
 
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+**Languages**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+**Web & Mobile**
+<br/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Fastify-202020?style=for-the-badge&logo=fastify&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
 
-![Next js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/fastify-202020?style=for-the-badge&logo=fastify&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI Badge](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff&style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQl-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+**Databases**
+<br/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
 
-![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+**Cloud & Hardware**
+<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white)
+---
 
+### 📊 GitHub Stats
 
-<!--
-**MinSiThu/MinSiThu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<a href="https://github.com/MinSiThu">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MinSiThu&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+</a>
+<a href="https://github.com/MinSiThu">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinSiThu&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+<div align="center">
+
+☕ If my open-source work or articles helped you, consider buying me a tea!
+
+</div>
