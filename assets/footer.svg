@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc48a" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#f08a7a" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#3a2a7a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: 'Cormorant Garamond',Georgia,'Times New Roman',serif; }
+    .f { animation: fade 5s ease-in-out infinite; }
+    @keyframes fade { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  </style>
+  <rect width="1200" height="140" fill="url(#g)"/>
+  <path d="M0,140 L0,110 C150,96 260,112 400,104 C560,94 680,116 820,108 C960,100 1080,112 1200,104 L1200,140 Z" fill="#241a4e"/>
+  <text x="600" y="72" text-anchor="middle" class="serif f" font-size="22" font-style="italic" fill="#fffaf3">"Threads that connect, tangle, and find their way back."</text>
+</svg>
